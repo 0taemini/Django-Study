@@ -15,8 +15,9 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
 
 urlpatterns = [
+    path('polls/', include("polls.urls")), # polls/로 시작하는 경로가 들어오면 앞부분을 제외하고 나머지 URL 경로 처리를 polls/urls.py에 위임
     path('admin/', admin.site.urls),
 ]
