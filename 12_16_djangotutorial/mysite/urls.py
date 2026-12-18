@@ -17,7 +17,13 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import include, path
 
+print("root URL 등록 시작")
+
 urlpatterns = [
+    path('apple/', include("apple.urls")),
     path('polls/', include("polls.urls")), # polls/로 시작하는 경로가 들어오면 앞부분을 제외하고 나머지 URL 경로 처리를 polls/urls.py에 위임
+    path('apple/', include("apple.urls")),
     path('admin/', admin.site.urls),
 ]
+
+print("root URL 등록 완료")
