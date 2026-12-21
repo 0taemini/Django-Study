@@ -2,12 +2,15 @@ from ninja import NinjaAPI
 # 설치한 패키지 이름은 django-ninja이지만 python에서 import할 때 사용하는 모듈 이름은 ninja임
 
 from polls.api import router as polls_router
+from envents.api import router as events_router
 
 api = NinjaAPI()
 # API의 엔드포인트와 설정을 관리하는 객체를 생성하는 코드임
 # 이 객체에 URL, HTTP 메서드, 인증 방식, API 문서 관련 설정 등을 등록할 수 있음
 
 api.add_router("/polls/", polls_router)
+api.add_router("/events", events_router)
+
 
 
 

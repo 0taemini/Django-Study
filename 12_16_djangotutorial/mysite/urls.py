@@ -26,6 +26,7 @@ urlpatterns = [
     path('polls/', include("polls.urls")), # polls/로 시작하는 경로가 들어오면 앞부분을 제외하고 나머지 URL 경로 처리를 polls/urls.py에 위임
     path('apple/', include("apple.urls")),
     path("api/", api.urls),
+    path("api/",api.urls),
     path('admin/', admin.site.urls),
 ]
 
